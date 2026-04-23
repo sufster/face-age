@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1f2937, #0b0f19);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: white;
+}
+
+/* Main wrapper */
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Webcam modern look */
+#webcam {
+  width: min(700px, 90vw);
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Overlay canvas sits exactly on webcam */
+#overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(700px, 90vw);
+  height: auto;
+  border-radius: 20px;
+}
+
+/* Info panel (glass effect) */
+#info {
+  margin-top: 20px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 16px;
+  text-align: center;
+  min-width: 250px;
+  transition: 0.3s ease;
+}
+
+/* Face text styling (if used inside info) */
+#text {
+  font-size: 18px;
+  font-weight: 600;
+}
